@@ -1,0 +1,52 @@
+
+BUILD A ROBUST MODEL VALIDATION SUITE
+WITH REGULARIZATION EXPERIMENTS
+
+1. OBJECTIVE
+To build and evaluate neural network models
+using different regularization techniques.
+
+2. DATASET
+Breast Cancer Wisconsin Dataset
+Total Records: 569
+Total Features: 30
+Classes: Malignant and Benign
+
+3. DATA PREPROCESSING
+- Dataset splitting
+- Feature scaling using StandardScaler
+- Training, validation and testing sets
+
+4. MODELS USED
+- Baseline Neural Network
+- Dropout Regularization
+- L2 Regularization
+
+5. REGULARIZATION TECHNIQUES
+- Dropout: 0.3 and 0.2
+- L2 Weight Regularization: 0.001
+
+6. EVALUATION
+All models were evaluated using:
+- Accuracy
+- Precision
+- Recall
+- F1 Score
+- Confusion Matrix
+- Training and Validation Loss
+
+7. MODEL COMPARISON
+
+            Model  Accuracy  Precision  Recall  F1 Score
+         Baseline    0.9419     0.9804  0.9259    0.9524
+          Dropout    0.9535     0.9808  0.9444    0.9623
+L2 Regularization    0.9419     0.9804  0.9259    0.9524
+
+8. CONCLUSION
+Three neural network models were trained
+and compared using the same test dataset.
+Regularization techniques were explored
+to study their effect on generalization.
+
+The final model should be selected based
+on test performance and validation results.
